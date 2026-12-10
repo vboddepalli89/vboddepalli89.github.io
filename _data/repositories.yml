@@ -1,14 +1,9 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - vboddepalli89
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - vboddepalli89/Integrative-Genomics-and-Deep-Learning-Based-Phenotyping-Reveal-the-Genetic-Architecture-of-Seed-Tra
+  - vboddepalli89/Image-based-pod-phenotyping
+  - vboddepalli89/Mungbean-Seedling-Vigor-Phenomics
