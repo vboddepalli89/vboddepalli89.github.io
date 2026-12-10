@@ -12,6 +12,6 @@ profiles:
     image_circular: false
     more_info: >
       <p>Venkata Naresh Boddepalli</p>
-      <p>PhD Candidate, Plant Breeding</p>
+      <p>Postdoctoral Research Associate, Plant Breeding</p>
       <p>Iowa State University</p>
 ---

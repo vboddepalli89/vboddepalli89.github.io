@@ -3,7 +3,7 @@ layout: about
 title: about
 permalink: /
 subtitle: >
-  PhD Candidate, <a href="https://www.agron.iastate.edu/">Department of Agronomy</a>, Iowa State University &nbsp;|&nbsp;
+  Postdoctoral Research Associate, <a href="https://www.agron.iastate.edu/">Department of Agronomy</a>, Iowa State University &nbsp;|&nbsp;
   Plant Breeder &nbsp;|&nbsp; Legume Genomics & AI-Assisted Phenomics
 
 profile:
@@ -23,7 +23,7 @@ latest_posts:
   enabled: false
 ---
 
-I am a plant breeder and PhD candidate at Iowa State University (expected December 2026), 
+I am a plant breeder and Postdoctoral Research Associate at Iowa State University, 
 with approximately 12 years of international experience in legume crop improvement across 
 South Asia and the USA. My research sits at the intersection of classical plant breeding, 
 genome-wide association studies (GWAS), high-throughput phenotyping, and machine learning — 
