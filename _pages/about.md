@@ -50,6 +50,8 @@ co-authored grant proposals securing over USD 1 million in international researc
 
 ## Recent Highlights
 
+- **Graduate Research Excellence Award 2026** — Iowa State University
+- **C. R. Weber Award for Excellence in Plant Breeding 2026** — Department of Agronomy, Iowa State University
 - **Gerald O. Mott Meritorious Graduate Student Award in Crop Science 2026** — Crop Science Society of America
 - **NAPB Borlaug Scholar 2026** — National Association of Plant Breeders
 - **Bayer Graduate Student Travel Award 2025**
