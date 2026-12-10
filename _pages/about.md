@@ -50,6 +50,7 @@ co-authored grant proposals securing over USD 1 million in international researc
 
 ## Recent Highlights
 
+- **Gerald O. Mott Meritorious Graduate Student Award in Crop Science 2026** — Crop Science Society of America
 - **NAPB Borlaug Scholar 2026** — National Association of Plant Breeders
 - **Bayer Graduate Student Travel Award 2025**
 - **FAA Part 107 Licensed Drone Pilot** — active certification for UAV field operations
